@@ -1,4 +1,5 @@
-# Ignore everything in this directory
-*
-# Except this file
-!.gitignore
+main.html
+main.pdf
+*_files/
+.ipynb_checkpoints
+.pixi/
