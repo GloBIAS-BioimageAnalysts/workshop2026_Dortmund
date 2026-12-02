@@ -23,6 +23,7 @@ The `exploration/` notebook then measures how much the segmentations agree
 data/           input images (4 scenes)
 results/        one folder per team member, with manual and LLM segmentations
 exploration/    analysis notebook, pixi environment, and exported IoU tables
+presentation/   workshop slides and the figures used in them
 ```
 
 ### `data/`
@@ -55,6 +56,13 @@ annotated.
     prompt results
   - `iou_prompts_summary.csv`: summary statistics of the table above
 - `pixi.toml` / `pixi.lock`: the environment definition
+
+### `presentation/`
+
+- `workshop_group1.pptx`: the Group 1 slides presented at the workshop
+- `screenshots/`: figures and animations used in the slides, such as the
+  manual annotations, manual and LLM uncertainty, the majority-vote ground
+  truth, and the biologist vs. expert prompt comparison
 
 ## How to run the exploration
 
