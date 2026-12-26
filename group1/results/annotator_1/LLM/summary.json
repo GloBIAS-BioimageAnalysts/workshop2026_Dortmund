@@ -1,0 +1,18 @@
+{
+  "total_cells": 51,
+  "per_image": {
+    "scene1": 11,
+    "scene2": 14,
+    "scene3": 14,
+    "scene4": 12
+  },
+  "parameters": {
+    "model": "cellpose-SAM (cpsam)",
+    "diameter": null,
+    "augment": true,
+    "flow_threshold": 0.4,
+    "cellprob_threshold": 0.0,
+    "min_area_px": 300,
+    "pixel_size_um": 0.4151
+  }
+}
